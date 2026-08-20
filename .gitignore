@@ -1,4 +1,82 @@
+# ==========================================
+# 3D Models & 3D Printing Repository .gitignore
+# ==========================================
+
+# --- Operating System & Desktop Metadata ---
 .DS_Store
-kenner/.DS_Store
-kenner/*/.DS_Store
-kenner/*/*/.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+
+# --- Slicers & G-code (Printer Machine Files) ---
+# G-code files are machine-specific and often large
+*.gcode
+*.gco
+*.g
+*.bgcode
+*.ctb
+*.cbddlp
+*.fdg
+*.sl1
+*.pwmx
+*.pwms
+*.pwmo
+*.goo
+
+# --- Slicer Projects, Caches & Logs ---
+# PrusaSlicer / SuperSlicer / OrcaSlicer / Bambu Studio
+*.3mf.bak
+*.gcode.bak
+*.bambu.log
+*.orca.log
+
+# Cura
+*.curaproject
+*.curaproject.3mf
+*.cura.log
+
+# Lychee Slicer / Chitubox
+*.lys
+*.chitubox
+*.ctb.bak
+
+# --- CAD / 3D Modeling Temporary & Auto-Save Files ---
+# Blender
+*.blend1
+*.blend2
+*.blend@
+
+# FreeCAD
+*.FCStd1
+*.FCStd2
+*.FCBak
+*.FCScript
+
+# Fusion 360 / SolidWorks / Rhino / AutoCAD
+*.dwl
+*.dwl2
+*.sldlfp
+*.~*
+*.bak
+*.tmp
+*.temp
+
+# --- Compressed Archive Bundles ---
+# Prevent accidentally re-adding unextracted >100MB archives
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.7z
+*.rar
+
+# --- IDE & Editor Settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
