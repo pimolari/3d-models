@@ -1,0 +1,4 @@
+Kenner Millennium Falcon Cockpit Cover by doogan78 on Thingiverse: https://www.thingiverse.com/thing:4792423
+
+Summary:
+Modeled to fit a 1979 Kenner Millennium Falcon. The dimensions are slightly different from the original through the windshield area, so I modeled a match fit windshield as well.  If you have the original windshield, it will probably fit loosely, I also don't have any clear filament on hand so I printed mine in gold.  I'd love to hear any feedback or post a make. My final version doesn't have the cleat on the left side.  I also modeled it with the cleat, like the original.  However, it is difficult to get the PLA to bend at the intended location without breaking other parts of the windshield frame. I did get one to hinge at the intended location and got only about 30 cycles out of the hinge before it snapped off.

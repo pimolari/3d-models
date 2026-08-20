@@ -16,28 +16,27 @@ Vintage collectibles (such as original Star Wars action figures, play sets, and 
 
 ```
 3d-models/
-├── README.md                          # Root repository documentation
-└── kenner/                            # Vintage Kenner toy replacement parts
-    ├── README.md                      # Overview of Kenner models
-    ├── atat/                          # Kenner Imperial AT-AT Walker parts
-    │   ├── kenner-atat-chin-gun.stl   # Chin blaster cannon
-    │   └── README.md                  # AT-AT model documentation
-    └── millenium falcon/              # Kenner Millennium Falcon (1979) parts
-        ├── Cockpit Seat for 1979 Kenner Millennium Falcon - 4859976.zip
-        ├── Front Side Panels for Kenner 1979 Millennium Falcon - 4858190.zip
-        ├── Kenner Millennium Falcon Cockpit Console - 4843224.zip
-        ├── Kenner Millennium Falcon Cockpit Cover - 4792423.zip
-        ├── Kenner Millennium Falcon Engine Vents - 4877946.zip
-        ├── Kenner Millennium Falcon Gunner's Chair - 4801041.zip
-        ├── Kenner Millennium Falcon Gunner's Window - 4843210.zip
-        ├── Millennium Falcon Canon Kenner 1979 - 6133333.zip
-        ├── Millennium Falcon Gunner Chair and Mechanism Kenner 1979 - 6133341.zip
-        ├── Millennium Falcon Radar Kenner 1979 - 6133311.zip
-        ├── Millennium Falcon Ramp and Hidraulic Kenner 1979 - 6133339.zip
-        ├── Modified floor board1for 1979 Millennium Falcon by Kenner - 2168312.zip
-        ├── Rampe Faucon Millennium kenner - 3583696.zip
-        ├── kenner-millennium-falcon-training-droid-arm-model_files.zip
-        └── README.md                  # Millennium Falcon model documentation
+├── README.md                                          # Root repository documentation
+└── kenner/                                            # Vintage Kenner toy replacement parts
+    ├── README.md                                      # Overview of Kenner models
+    ├── atat/                                          # Kenner Imperial AT-AT Walker parts
+    │   ├── kenner-atat-chin-gun.stl                   # Chin blaster cannon
+    │   └── README.md                                  # AT-AT model documentation
+    └── millenium falcon/                              # Kenner Millennium Falcon (1979) parts
+        ├── kenner-millennium-falcon-cockpit-console-4843224/
+        ├── kenner-millennium-falcon-cockpit-cover-4792423/
+        ├── kenner-millennium-falcon-cockpit-seat-4859976/
+        ├── kenner-millennium-falcon-engine-vents-4877946/
+        ├── kenner-millennium-falcon-front-side-panels-4858190/
+        ├── kenner-millennium-falcon-gunner-chair-and-mechanism-6133341/
+        ├── kenner-millennium-falcon-gunners-chair-4801041/
+        ├── kenner-millennium-falcon-gunners-window-4843210/
+        ├── kenner-millennium-falcon-modified-floor-board-2168312/
+        ├── kenner-millennium-falcon-radar-6133311/
+        ├── kenner-millennium-falcon-ramp-and-hydraulic-6133339/
+        ├── kenner-millennium-falcon-ramp-modular-reinforced-3583696/
+        ├── kenner-millennium-falcon-training-droid-arm/
+        └── README.md                                  # Millennium Falcon model documentation
 ```
 
 ---
@@ -46,7 +45,7 @@ Vintage collectibles (such as original Star Wars action figures, play sets, and 
 
 - **[kenner/](file:///Users/gmongelli/repo/pimolari/3d-models/kenner/README.md)**: Replacement parts for vintage Kenner lines.
   - **[atat/](file:///Users/gmongelli/repo/pimolari/3d-models/kenner/atat/README.md)**: Replacement chin blasters and accessories for the Imperial AT-AT Walker.
-  - **[millenium falcon/](file:///Users/gmongelli/repo/pimolari/3d-models/kenner/millenium%20falcon/README.md)**: Cockpit pieces, gunner turret station & quad-cannons, radar dish, landing ramps & hydraulics, interior accessories, and hull details for the 1979 Millennium Falcon.
+  - **[millenium falcon/](file:///Users/gmongelli/repo/pimolari/3d-models/kenner/millenium%20falcon/README.md)**: Cockpit pieces, gunner turret station & windows, radar dish, landing ramps & hydraulics, interior accessories, and hull details for the 1979 Millennium Falcon.
 
 ---
 
